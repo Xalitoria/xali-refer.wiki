@@ -1,21 +1,13 @@
-### Getting Started
-- [Home](Home)
-- [Installation](Installation)
-- [Configuration](Configuration)
+**XaliRefer**
 
-### Features & Usage
-- [Rewards and Leaderboards](Rewards-and-Leaderboards)
-- [Network and Domains](Network-and-Domains)
-- [Commands and Permissions](Commands-and-Permissions)
-- [Placeholders](Placeholders)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-refer/).
 
-### Developers & Support
-- [Public API](Public-API)
-- [Troubleshooting](Troubleshooting)
-
-### Links
-- [Repository](https://github.com/Xalitoria/xali-refer)
-- [README](https://github.com/Xalitoria/xali-refer/blob/main/README.md)
-- [XaliPlaytime Wiki](https://github.com/Xalitoria/xali-playtime/wiki)
-- [Releases](https://github.com/Xalitoria/xali-refer/releases)
-- [Issues](https://github.com/Xalitoria/xali-refer/issues)
+- [Overview](https://wiki.xalitoria.com/xali-refer/)
+- [Installation](https://wiki.xalitoria.com/xali-refer/installation/)
+- [Configuration](https://wiki.xalitoria.com/xali-refer/configuration/)
+- [Rewards and Leaderboards](https://wiki.xalitoria.com/xali-refer/rewards-and-leaderboards/)
+- [Network and Domains](https://wiki.xalitoria.com/xali-refer/network-and-domains/)
+- [Commands and Permissions](https://wiki.xalitoria.com/xali-refer/commands-and-permissions/)
+- [Placeholders](https://wiki.xalitoria.com/xali-refer/placeholders/)
+- [Public API](https://wiki.xalitoria.com/xali-refer/public-api/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-refer/troubleshooting/)

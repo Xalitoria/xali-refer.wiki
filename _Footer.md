@@ -1,1 +1,1 @@
-**XaliRefer** · [Repository](https://github.com/Xalitoria/xali-refer) · [README](https://github.com/Xalitoria/xali-refer/blob/main/README.md) · [Issues](https://github.com/Xalitoria/xali-refer/issues)
+Documentation has moved to **[wiki.xalitoria.com/xali-refer/](https://wiki.xalitoria.com/xali-refer/)** · [All Xalitoria Docs](https://wiki.xalitoria.com/)
